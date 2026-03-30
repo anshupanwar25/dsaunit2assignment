@@ -1,0 +1,35 @@
+=== Dynamic Array ===
+[0]
+[0, 1]
+Resizing from 2 to 4
+[0, 1, 2]
+[0, 1, 2, 3]
+Resizing from 4 to 8
+...
+Pop: 9
+Pop: 8
+Pop: 7
+
+=== Singly Linked List ===
+30 -> 20 -> 10 -> None
+30 -> 20 -> 10 -> 40 -> 50 -> None
+30 -> 10 -> 40 -> 50 -> None
+
+=== Doubly Linked List ===
+1 <-> 2 <-> 3 <-> None
+1 <-> 2 <-> 99 <-> 3 <-> None
+1 <-> 99 <-> 3 <-> None
+
+=== Stack ===
+Peek: 20
+Pop: 20
+
+=== Queue ===
+Front: 1
+Dequeue: 1
+
+=== Parentheses Checker ===
+([]) -> True
+([)] -> False
+((( -> False
+ -> True
